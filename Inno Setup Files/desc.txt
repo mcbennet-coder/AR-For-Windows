@@ -1,0 +1,30 @@
+DISCLAIMER
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The author(s) of this Program are NOT LIABLE for:
+- any direct or indirect damage resulting from the use or inability to use
+  the Program;
+- damage to or loss of data;
+- failure of hardware (devices), software, or the operating system;
+- any other consequences related to running or installing the Program.
+
+You use this Program entirely at your own risk. It is recommended to create a
+backup of important data before running it.
+
+A utility for rebooting into UEFI, Boot Menu, Safe Mode (CLI), and performing a normal restart.
+
+This project was created by an enthusiast (please don't judge too harshly). I honestly don't care that the Tkinter GUI in the Python code is a bit rough around the edges - the main thing is that it works. (In a future version, there might be a proper UI with Blackjack and Safe Mode. 😉)
+
+If you have a PC with an MSI, Biostar, Gigabyte, or any American Megatrends UEFI/BIOS, you may experience issues related to Fast Boot. It sometimes happens that when the PC boots, the keys for entering the Boot Menu and UEFI don't work. This utility solves that problem. It also works in Safe Mode, in case the system is in really bad shape.
+
+100% open source project.
+
+Supports Windows 10 21H2 and above. Tests were conducted on the following systems: Windows 10 LTSC 21H2 (virtual machine) and Windows 11 IoT Enterprise LTSC 24H2 (host).
+
